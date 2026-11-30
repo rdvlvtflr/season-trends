@@ -116,8 +116,11 @@
       "date": "2026-11-29T16:30:00Z",
       "opponent": "Manchester City FC",
       "home": true,
-      "points": null,
-      "result": null
+      "points": 1,
+      "result": {
+        "home": 2,
+        "away": 2
+      }
     },
     {
       "date": "2026-12-02T20:15:00Z",
