@@ -126,8 +126,11 @@
       "date": "2026-12-02T20:15:00Z",
       "opponent": "Brentford FC",
       "home": false,
-      "points": null,
-      "result": null
+      "points": 1,
+      "result": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-06T16:30:00Z",
