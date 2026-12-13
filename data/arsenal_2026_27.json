@@ -146,8 +146,11 @@
       "date": "2026-12-13T14:00:00Z",
       "opponent": "AFC Bournemouth",
       "home": true,
-      "points": null,
-      "result": null
+      "points": 3,
+      "result": {
+        "home": 4,
+        "away": 1
+      }
     },
     {
       "date": "2026-12-20T16:30:00Z",
